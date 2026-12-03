@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "oxfmt": "0.81.0",
-    "oxlint": "1.95.0",
+    "oxlint": "1.96.0",
     "wrangler": "4.169.1"
   },
   "lumos": {
